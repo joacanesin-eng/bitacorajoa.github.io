@@ -1,0 +1,13 @@
+title: "El Random de Joaquín"
+description: "Ideas random, apuntes sueltos y lo que se me cruce por la cabeza"
+theme: minima
+author: Joaquín
+show_excerpts: true
+
+# Configuración de minima (el theme por defecto de GitHub Pages)
+minima:
+  skin: dark
+  social_links:
+    - { platform: github, user_url: "https://github.com/TU-USUARIO" }
+
+# Podés cambiar "skin" a: classic, dark, solarized-light, solarized-dark, auburn
